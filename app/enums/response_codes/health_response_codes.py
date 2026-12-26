@@ -1,7 +1,9 @@
 from enum import Enum
 
+from app.enums.response_codes.base_response_code import BaseResponseCode
 
-class HealthResponseCodes(str, Enum):
+
+class HealthResponseCodes(BaseResponseCode):
     """
     defines response codes for the system-wide health
     """

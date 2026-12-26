@@ -1,5 +1,7 @@
 from dataclasses import dataclass
 
+from app.enums.response_codes.base_response_code import BaseResponseCode
+
 
 @dataclass(frozen=True)
 class ResponseDefinition:
@@ -9,6 +11,6 @@ class ResponseDefinition:
     centralizes HTTP status codes, application-specific response codes and human-readable messages to ensure consistency across the API
     """
 
-    status_code: int    # http statu code
-    code: str           # reponse code 
-    message: str        # response message
+    status_code: int            # http statu code
+    code: BaseResponseCode      # reponse code 
+    message: str                # response message
